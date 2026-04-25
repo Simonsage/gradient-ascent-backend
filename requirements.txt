@@ -1,0 +1,11 @@
+fastapi
+uvicorn
+langchain
+langchain-groq
+langchain-community
+langgraph
+chromadb
+sentence-transformers
+duckduckgo-search
+python-dotenv
+numexpr
